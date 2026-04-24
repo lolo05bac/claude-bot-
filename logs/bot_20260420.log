@@ -1,0 +1,121 @@
+2026-04-20 16:05:50,864 | orchestrator         | INFO    | ============================================================
+2026-04-20 16:05:50,864 | orchestrator         | INFO    | DAILY CYCLE START · 2026-04-20 16:05 ET
+2026-04-20 16:05:50,864 | orchestrator         | INFO    | ============================================================
+2026-04-20 16:05:50,864 | orchestrator         | INFO    | [1/7] Ingesting market data...
+2026-04-20 16:05:50,864 | ingestion            | INFO    | Loaded universe of 29 tickers
+2026-04-20 16:05:50,864 | orchestrator         | INFO    |       Universe: 29 tickers
+2026-04-20 16:05:50,864 | orchestrator         | INFO    |       Insider filings: 0
+2026-04-20 16:05:50,864 | orchestrator         | INFO    |       Upcoming earnings: 0
+2026-04-20 16:05:50,864 | orchestrator         | INFO    | [2/7] Running quant pre-filter...
+2026-04-20 16:05:50,864 | prefilter            | INFO    | Post-universe filter: 0 tickers
+2026-04-20 16:05:50,864 | prefilter            | INFO    |   Screen 'insider_buy_cluster': 0 tickers
+2026-04-20 16:05:50,864 | prefilter            | INFO    |   Screen 'activist_stake': 0 tickers
+2026-04-20 16:05:50,864 | prefilter            | INFO    |   Screen 'congress_buy': 0 tickers
+2026-04-20 16:05:50,864 | prefilter            | INFO    |   Screen 'deep_value': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'oversold_quality': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'short_squeeze': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'earnings_in_14d': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen '52w_low_bounce': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen '52w_high_breakout': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'rsi_extreme': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'peg_under_one': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'high_fcf_yield': 0 tickers
+2026-04-20 16:05:50,865 | prefilter            | INFO    |   Screen 'revenue_acceleration': 0 tickers
+2026-04-20 16:05:50,865 | orchestrator         | INFO    |       Passed filters: 0 candidates
+2026-04-20 16:05:50,865 | orchestrator         | INFO    | [3/7] Scoring across 4 strategy engines...
+2026-04-20 16:05:50,865 | strategies           | INFO    | [alpha_hunter] 0 candidates passed (score >= 7.5)
+2026-04-20 16:05:50,865 | strategies           | INFO    | [swing] 0 candidates passed (score >= 6.5)
+2026-04-20 16:05:50,865 | strategies           | INFO    | [quality] 0 candidates passed (score >= 7.8)
+2026-04-20 16:05:50,865 | strategies           | INFO    | [event_driven] 0 candidates passed (score >= 7.0)
+2026-04-20 16:05:50,865 | orchestrator         | INFO    |       Top candidates for deep-dive: 0
+2026-04-20 16:05:50,865 | orchestrator         | INFO    | [4/7] Convening swarm council...
+2026-04-20 16:05:50,865 | swarm                | INFO    | Swarm deliberating on 0 candidates
+2026-04-20 16:05:50,865 | orchestrator         | INFO    |       Swarm strong-buy signals: 0
+2026-04-20 16:05:50,865 | orchestrator         | INFO    | [5/7] Portfolio manager reviewing...
+2026-04-20 16:05:50,865 | orchestrator         | INFO    |       Buy orders: 0
+2026-04-20 16:05:50,865 | orchestrator         | INFO    |       Sell orders: 0
+2026-04-20 16:05:50,865 | orchestrator         | INFO    |       Trim orders: 0
+2026-04-20 16:05:50,865 | orchestrator         | INFO    | [6/7] Executing trades...
+2026-04-20 16:05:50,867 | orchestrator         | INFO    |       Fills: 0
+2026-04-20 16:05:50,867 | orchestrator         | INFO    | [7/7] Generating daily debrief...
+2026-04-20 16:05:50,867 | reporter             | INFO    | Report saved to data/reports/20260420.md
+2026-04-20 16:05:50,867 | reporter             | INFO    | Report generated: NAV $100,000.00 | Daily P&L +0.00%
+2026-04-20 16:05:50,867 | orchestrator         | INFO    |       Report sent · Portfolio value: $100,000.00
+2026-04-20 16:05:50,867 | orchestrator         | INFO    | ============================================================
+2026-04-20 17:27:47,959 | orchestrator         | INFO    | ============================================================
+2026-04-20 17:27:49,382 | orchestrator         | INFO    | DAILY CYCLE START · 2026-04-20 17:27 ET
+2026-04-20 17:27:49,382 | orchestrator         | INFO    | ============================================================
+2026-04-20 17:27:49,382 | orchestrator         | INFO    | [1/7] Ingesting market data...
+2026-04-20 17:27:49,382 | ingestion            | INFO    | Fetching data for 113 tickers...
+2026-04-20 17:27:49,384 | ingestion            | INFO    |   Downloading price history...
+2026-04-20 17:27:51,040 | ingestion            | INFO    |   SEC EDGAR: found 100 recent Form 4 filings
+2026-04-20 17:27:52,216 | ingestion            | INFO    |   Macro: VIX=19.7, 10Y=4.27%, SPY=$708.01, regime=bull
+2026-04-20 17:27:54,079 | yfinance             | ERROR   | Failed to get ticker 'RIOT' reason: Failed to perform, curl: (6) getaddrinfo() thread failed to start. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-04-20 17:27:54,080 | yfinance             | ERROR   | $RIOT: possibly delisted; no price data found  (period=6mo)
+2026-04-20 17:27:54,081 | yfinance             | ERROR   | Failed to get ticker 'FLY' reason: Failed to perform, curl: (6) getaddrinfo() thread failed to start. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-04-20 17:27:54,081 | yfinance             | ERROR   | $FLY: possibly delisted; no price data found  (period=6mo)
+2026-04-20 17:27:54,082 | yfinance             | ERROR   | Failed to get ticker 'TSLA' reason: Failed to perform, curl: (6) getaddrinfo() thread failed to start. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-04-20 17:27:54,083 | yfinance             | ERROR   | $TSLA: possibly delisted; no price data found  (period=6mo)
+2026-04-20 17:27:54,115 | yfinance             | ERROR   | Failed to get ticker 'RKLB' reason: Failed to perform, curl: (77) error setting certificate verify locations:  CAfile: /Library/Frameworks/Python.framework/Versions/3.14/etc/openssl/cert.pem CApath: none. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-04-20 17:27:54,132 | yfinance             | ERROR   | HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PALP"}}}
+2026-04-20 17:27:54,159 | yfinance             | ERROR   | $RKLB: possibly delisted; no price data found  (period=6mo)
+2026-04-20 17:27:54,622 | yfinance             | ERROR   | $PALP: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+2026-04-20 17:27:54,625 | yfinance             | ERROR   | 
+62 Failed downloads:
+2026-04-20 17:27:54,625 | yfinance             | ERROR   | ['VEEV', 'KLAC', 'NET', 'SNOW', 'SOFI', 'OSCR', 'TTD', 'BRK-B', 'NVO', 'ASTS', 'NVDA', 'HIMS', 'PL', 'APLD', 'MGNI', 'ENPH', 'TSM', 'BBAI', 'COHR', 'COIN', 'ZS', 'CRWV', 'APP', 'OPEN', 'WOLF', 'AMC', 'DLR', 'DDOG', 'ANET', 'CPNG', 'VRT', 'RTX', 'ORCL', 'BA', 'MRVL', 'SMCI', 'PYPL', 'NOW', 'CIFR', 'ZG', 'AXTI', 'MELI', 'CRM', 'CVNA', 'FSLR', 'SHOP', 'ASML', 'LITE', 'BLNK', 'PCOR', 'EQIX', 'GOOGL', 'QUBT', 'SQ', 'GD', 'CVX']: OperationalError('unable to open database file')
+2026-04-20 17:27:54,626 | yfinance             | ERROR   | ['RIOT', 'FLY', 'TSLA', 'RKLB']: possibly delisted; no price data found  (period=6mo)
+2026-04-20 17:27:54,626 | yfinance             | ERROR   | ['RDFN']: DNSError('Failed to perform, curl: (6) getaddrinfo() thread failed to start. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')
+2026-04-20 17:27:54,627 | yfinance             | ERROR   | ['PALP']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+2026-04-20 17:27:54,670 | ingestion            | INFO    |   Fetching fundamentals (this takes 2-3 minutes)...
+2026-04-20 17:27:54,671 | ingestion            | INFO    |     Batch 1/6: MSFT...LCID
+2026-04-20 17:28:00,667 | ingestion            | INFO    |     Batch 2/6: AAOI...V
+2026-04-20 17:28:11,643 | ingestion            | INFO    |     Batch 3/6: MA...HOOD
+2026-04-20 17:28:21,743 | yfinance             | ERROR   | HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SQ"}}}
+2026-04-20 17:28:22,974 | ingestion            | INFO    |     Batch 4/6: NU...PANW
+2026-04-20 17:28:34,013 | ingestion            | INFO    |     Batch 5/6: CRWD...TTD
+2026-04-20 17:28:45,051 | yfinance             | ERROR   | HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PALP"}}}
+2026-04-20 17:28:45,731 | yfinance             | ERROR   | HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PALP"}}}
+2026-04-20 17:28:46,245 | yfinance             | ERROR   | HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PALP"}}}
+2026-04-20 17:28:47,150 | ingestion            | INFO    |     Batch 6/6: MGNI...RIOT
+2026-04-20 17:28:50,102 | yfinance             | ERROR   | HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RDFN"}}}
+2026-04-20 17:28:55,714 | ingestion            | INFO    |   Got data for 100 tickers
+2026-04-20 17:28:55,720 | ingestion            | INFO    | Ingestion complete: 100 tickers, 40 insider filings
+2026-04-20 17:28:55,720 | orchestrator         | INFO    |       Universe: 100 tickers
+2026-04-20 17:28:55,721 | orchestrator         | INFO    |       Insider filings: 40
+2026-04-20 17:28:55,721 | orchestrator         | INFO    |       Upcoming earnings: 0
+2026-04-20 17:28:55,721 | orchestrator         | INFO    | [2/7] Running quant pre-filter...
+2026-04-20 17:28:55,721 | prefilter            | INFO    | Post-universe filter: 97 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'insider_buy_cluster': 0 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'activist_stake': 0 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'congress_buy': 0 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'deep_value': 2 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'oversold_quality': 5 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'short_squeeze': 16 tickers
+2026-04-20 17:28:55,722 | prefilter            | INFO    |   Screen 'earnings_in_14d': 39 tickers
+2026-04-20 17:28:55,723 | prefilter            | INFO    |   Screen '52w_low_bounce': 4 tickers
+2026-04-20 17:28:55,723 | prefilter            | INFO    |   Screen '52w_high_breakout': 3 tickers
+2026-04-20 17:28:55,723 | prefilter            | INFO    |   Screen 'rsi_extreme': 30 tickers
+2026-04-20 17:28:55,723 | prefilter            | INFO    |   Screen 'peg_under_one': 28 tickers
+2026-04-20 17:28:55,723 | prefilter            | INFO    |   Screen 'high_fcf_yield': 7 tickers
+2026-04-20 17:28:55,723 | prefilter            | INFO    |   Screen 'revenue_acceleration': 38 tickers
+2026-04-20 17:28:55,723 | orchestrator         | INFO    |       Passed filters: 91 candidates
+2026-04-20 17:28:55,723 | orchestrator         | INFO    | [3/7] Scoring across 4 strategy engines...
+2026-04-20 17:28:55,731 | strategies           | INFO    | [alpha_hunter] 0 candidates passed (score >= 7.5)
+2026-04-20 17:28:55,731 | strategies           | INFO    | [swing] 25 candidates passed (score >= 6.5)
+2026-04-20 17:28:55,731 | strategies           | INFO    | [quality] 41 candidates passed (score >= 7.8)
+2026-04-20 17:28:55,731 | strategies           | INFO    | [event_driven] 0 candidates passed (score >= 7.0)
+2026-04-20 17:28:55,731 | orchestrator         | INFO    |       Top candidates for deep-dive: 59
+2026-04-20 17:28:55,731 | orchestrator         | INFO    | [4/7] Convening swarm council...
+2026-04-20 17:28:55,731 | swarm                | INFO    | Swarm deliberating on 12 candidates
+2026-04-20 17:28:55,734 | orchestrator         | INFO    |       Swarm strong-buy signals: 0
+2026-04-20 17:28:55,734 | orchestrator         | INFO    | [5/7] Portfolio manager reviewing...
+2026-04-20 17:28:55,734 | orchestrator         | INFO    |       Buy orders: 0
+2026-04-20 17:28:55,734 | orchestrator         | INFO    |       Sell orders: 0
+2026-04-20 17:28:55,734 | orchestrator         | INFO    |       Trim orders: 0
+2026-04-20 17:28:55,734 | orchestrator         | INFO    | [6/7] Executing trades...
+2026-04-20 17:28:55,736 | orchestrator         | INFO    |       Fills: 0
+2026-04-20 17:28:55,736 | orchestrator         | INFO    | [7/7] Generating daily debrief...
+2026-04-20 17:28:59,020 | reporter             | INFO    | Report saved to data/reports/20260420.md
+2026-04-20 17:28:59,023 | reporter             | INFO    | Report generated: NAV $100,000.00 | Daily P&L +0.00%
+2026-04-20 17:28:59,023 | orchestrator         | INFO    |       Report sent · Portfolio value: $100,000.00
+2026-04-20 17:28:59,023 | orchestrator         | INFO    | ============================================================

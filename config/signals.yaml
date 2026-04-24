@@ -1,0 +1,76 @@
+# Alpha Hunter Bot v5 — Signal scoring thresholds & weights
+# Edit here, not in code. All v5 scoring reads from this file.
+
+insider:
+  # Minimum single-insider purchase to count as signal
+  min_value_usd: 50000
+  # Tier thresholds (aggregate across all insiders per ticker, last N days)
+  strong_usd: 500000
+  very_strong_usd: 5000000
+  # Score boost by signal-strength tier from EdgarForm4Scanner
+  scores:
+    exceptional: 8      # CEO/CFO discretionary $5M+
+    very_strong: 6      # $5M+ or C-suite $500K+
+    strong: 4           # $500K+ or C-suite $50K+
+    moderate: 2         # $50K+
+    weak: 0
+  # Bonuses added on top of tier score
+  cluster_bonus: 2      # 2+ distinct insiders in the window
+  ceo_cfo_bonus: 2      # CEO/CFO in the buyer list
+  # Penalty when >50% of purchase $ is pre-planned (10b5-1)
+  planned_10b5_penalty: -1
+  # Lookback window (days) for the EDGAR scan
+  lookback_days: 30
+
+activist:
+  min_stake_pct: 5.0
+  score: 4
+
+contracts:
+  min_dollar: 10000000
+  score: 3
+
+catalyst:
+  # Earnings in N days -> "EARNINGS_SOON" tag
+  earnings_soon_days: [5, 21]
+  earnings_soon_score: 3
+  # Earnings inside N days -> "EARNINGS_BINARY_RISK" tag
+  earnings_binary_days: 5
+  earnings_binary_score: -1
+
+short:
+  squeeze_pct: 20
+  score: 3
+  moderate_pct: 15
+  score_moderate: 1
+
+analyst_actions:
+  upgrade_score: 2
+  downgrade_score: -1
+
+swarm:
+  weights:
+    value: 0.10
+    growth: 0.10
+    smart_money: 0.16
+    contrarian: 0.08
+    macro: 0.06
+    quant: 0.08
+    catalyst: 0.12
+    technical: 0.07
+    supply_chain: 0.06
+    risk: 0.05
+    social: 0.12
+  # How many tickers to send to the swarm after quick-score + research
+  max_swarm: 30
+  # How many for the CIO debate round
+  max_debate: 10
+
+deepdive:
+  max_tickers: 5
+  min_conviction: 6.5
+
+validation:
+  # Forward-return horizons to backfill (calendar days)
+  horizons_days: [1, 5, 21, 63]
+  benchmark: SPY

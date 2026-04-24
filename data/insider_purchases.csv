@@ -1,0 +1,3 @@
+scan_date,ticker,company,insider_name,title,shares,price,total_value,transaction_date,filing_date,is_10b5_1,signal_strength
+2026-04-24,N/A,Calamos Aksia Alternative Credit & Income Fund,CALAMOS JOHN P SR,Global CIO,10006,10.72,107265.66,2025-06-05,2026-04-23,False,moderate
+2026-04-24,N/A,Calamos Aksia Alternative Credit & Income Fund,CALAMOS JOHN P SR,Global CIO,8942,10.52,94076.27,2024-07-10,2026-04-23,False,moderate

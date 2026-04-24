@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__pdf-viewer__display_pdf",
+      "Bash(wc -l /Users/laurensbac/Desktop/alpha_bot/*.py)",
+      "Bash(./.venv/bin/python -c \"from src.v5 import insider; print\\('import OK'\\); print\\(insider.load_config\\(\\)['insider']\\)\")",
+      "Bash(./.venv/bin/python -c \"from src.v5 import catalysts; w = catalysts.get_earnings_window\\('MSFT'\\); print\\(w\\)\")",
+      "Bash(./.venv/bin/python -c \"from src.v5 import tracker; tracker.ensure_header\\(\\); import csv; r=list\\(csv.reader\\(open\\('data/signal_tracker.csv'\\)\\)\\); print\\('header cols:', len\\(r[0]\\)\\); print\\('first row cols:', len\\(r[1]\\)\\); print\\('header ok:', r[0]==tracker.V5_COLUMNS\\)\")",
+      "Bash(./.venv/bin/python -c ':*)",
+      "Bash(./.venv/bin/python -m py_compile src/v5/insider.py src/v5/catalysts.py src/v5/research.py src/v5/swarm.py src/v5/attribution.py src/v5/tracker.py src/pipeline_v5.py scripts/backfill_returns.py)",
+      "Bash(./.venv/bin/python -m src.v5.insider --days 3 --refresh --dump)",
+      "Bash(./.venv/bin/python scripts/backfill_returns.py --lookback-days 200 --dry-run)",
+      "Bash(./.venv/bin/python -m src.pipeline_v5 --help)"
+    ]
+  }
+}

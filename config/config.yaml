@@ -1,0 +1,73 @@
+# Alpha Hunter Bot configuration
+# Tailored to Lolo: $100K capital, Russell 3000 universe, all 4 strategies
+
+starting_capital: 100000
+paper_trading: true        # ALWAYS start here. Flip to false only after months of paper-trading validation.
+auto_approve: false        # set true only if you've wired Telegram/email approval for live
+
+universe: russell_3000
+min_price: 1.00
+min_avg_volume: 500000
+min_market_cap: 200000000  # $200M minimum — skip the micro-caps below this
+
+# Strategy allocation (must sum to 1.0)
+allocation:
+  alpha_hunter: 0.40
+  quality: 0.30
+  swing: 0.15
+  event_driven: 0.10
+  cash_reserve: 0.05
+
+# Position sizing limits
+limits:
+  max_single_position: 0.15      # nothing over 15% of portfolio
+  max_sector_exposure: 0.30      # nothing over 30% per GICS sector
+  max_alpha_positions: 6
+  max_quality_positions: 4
+  max_swing_positions: 5
+  max_event_positions: 3
+
+# Risk circuit breakers
+risk:
+  daily_loss_circuit_breaker: -0.03   # stop new buys after -3% day
+  max_drawdown_alert: -0.10
+  max_drawdown_halt: -0.20            # halt entirely at -20% drawdown
+  portfolio_beta_cap: 1.5
+  max_correlation_cluster: 0.70
+
+# Alpha Hunter scoring weights (must sum to 1.0)
+scoring_weights:
+  valuation_gap: 0.20
+  catalyst_clarity: 0.20
+  revenue_growth: 0.15
+  insider_signal: 0.15
+  balance_sheet: 0.10
+  moat: 0.10
+  management: 0.05
+  macro: 0.05
+
+# Minimum scores to trade (strategy-specific)
+min_alpha_hunter_score: 7.5
+min_quality_score: 7.8
+min_swing_score: 6.5
+min_event_driven_score: 7.0
+
+# LLM settings
+llm_model: claude-opus-4-6                    # the deep-dive model for swarm synthesis
+llm_model_cheap: claude-haiku-4-5-20251001    # cheap model for bulk agent scoring (6 agents x 12 candidates = 72 calls/day)
+max_swarm_candidates: 12                       # top 12 candidates face the swarm each day
+
+# API keys (prefer env vars — leave blank here in version control)
+api:
+  polygon:
+  alpaca_key:
+  alpaca_secret:
+  alpaca_base_url: "https://paper-api.alpaca.markets"
+  anthropic:
+  quiver:
+  benzinga:
+
+# Notification channels
+telegram_bot_token:
+telegram_chat_id:
+email_to:

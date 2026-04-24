@@ -1,0 +1,25 @@
+{
+  "N/A": {
+    "total_value": 201341.93,
+    "n_insiders": 1,
+    "n_transactions": 2,
+    "has_ceo_cfo": false,
+    "max_single": 107265.66,
+    "signal": "moderate",
+    "planned_share": 0.0,
+    "top_buyers": [
+      {
+        "name": "CALAMOS JOHN P SR",
+        "title": "Global CIO",
+        "total": 107265.66,
+        "is_10b5_1": false
+      },
+      {
+        "name": "CALAMOS JOHN P SR",
+        "title": "Global CIO",
+        "total": 94076.27,
+        "is_10b5_1": false
+      }
+    ]
+  }
+}

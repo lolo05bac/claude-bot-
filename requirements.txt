@@ -1,0 +1,33 @@
+# Core
+aiohttp>=3.9.0
+pyyaml>=6.0
+python-dateutil>=2.8
+pydantic>=2.0
+
+# Market data
+polygon-api-client>=1.14.0
+yfinance>=0.2.40
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Broker
+alpaca-py>=0.25.0
+
+# LLM
+anthropic>=0.40.0
+
+# SEC filings
+sec-api>=1.0.15            # simpler SEC EDGAR access — optional, DIY parsing also works
+
+# Notifications
+python-telegram-bot>=20.7  # optional
+
+# Backtesting (optional but recommended)
+backtrader>=1.9.78
+vectorbt>=0.26.0           # optional, faster
+
+# Dev/testing
+pytest>=7.4
+pytest-asyncio>=0.23
+black>=24.0
+ruff>=0.1
